@@ -1,4 +1,3 @@
-# Commands
 For Jeanne to understand, you must precede your commands with the operator character (default `!`). This character can be changed in config.
 
 ## audio
