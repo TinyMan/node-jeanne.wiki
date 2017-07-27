@@ -2,7 +2,7 @@ For Jeanne to understand, you must precede your commands with the operator chara
 (Oral Command, in french)
 
 ## Subscriptions 
-news : Give the list of the 5 latest video of each channel
+* `news` : Give the list of the 5 latest video of each channel
 * `subscribe` ... : Subscribe to the channel ... 
 * `subscriptions` :  Give the list of channel subscribed
 * `unsubscribe` ... : Unsubscribe from the channel ... 
