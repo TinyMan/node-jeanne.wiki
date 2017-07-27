@@ -58,7 +58,6 @@ For Jeanne to understand, you must precede your commands with the operator chara
 
 ## Jeanne
 * `afk` --
-* `clear-buffer` --
 * `feedback` --
 * `home` : Jeanne returns in the channel ...
 * `info` --
